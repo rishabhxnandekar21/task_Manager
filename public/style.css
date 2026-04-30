@@ -1,0 +1,192 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+}
+
+/* Layout */
+.layout {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #1f2937;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar p {
+    margin: 12px 0;
+    cursor: pointer;
+    color: #d1d5db;
+}
+
+.sidebar p:hover {
+    color: white;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Topbar */
+.topbar h1 {
+    margin-bottom: 20px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    flex: 1;
+    min-width: 200px;
+    font-size: 14px;
+}
+
+/* Add Button */
+.add-btn {
+    background: linear-gradient(45deg, #6366f1, #8b5cf6);
+    padding: 12px 18px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.add-btn:hover {
+    opacity: 0.9;
+}
+
+/* Status Buttons */
+.status-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.status-btn {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #e5e7eb;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.status-btn.active {
+    background: #6366f1;
+    color: white;
+}
+
+/* Task Grid */
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Task Card */
+.task-card {
+    background: white;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+.task-card:hover {
+    transform: translateY(-4px);
+}
+
+.task-card h3 {
+    margin: 0 0 8px 0;
+}
+
+.task-card p {
+    margin: 5px 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+/* Status Colors */
+.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.working {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.done {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Task Buttons */
+.task-actions {
+    margin-top: 12px;
+}
+
+.task-actions button {
+    margin-right: 6px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Status Buttons Inside Card */
+.task-actions button:nth-child(1) {
+    background: #fbbf24;
+    color: black;
+}
+
+.task-actions button:nth-child(2) {
+    background: #3b82f6;
+    color: white;
+}
+
+.task-actions button:nth-child(3) {
+    background: #10b981;
+    color: white;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
